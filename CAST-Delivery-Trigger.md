@@ -29,8 +29,8 @@ Please read helpFile.htm.
 
 For bugs, feature requests
 * create a ticket [here](https://github.com/CAST-Extend/com.castsoftware.uc.castdeliverytrigger/issues)
-* for bugs provide :
-** application Level log (located in Log folder)
+* for bugs provide:
++ application Level log (located in Log folder)
 
 For contributions
 * create a pull request [here](https://github.com/CAST-Extend/com.castsoftware.uc.castdeliverytrigger/pulls)
