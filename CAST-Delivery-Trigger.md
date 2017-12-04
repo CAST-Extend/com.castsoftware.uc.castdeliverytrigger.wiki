@@ -1,3 +1,5 @@
+
+***
 # Description
 
 It is a Windows service that monitors the Delivery folder and detects new deliveries. When a new delivery is tracked, a trigger file is generated in a defined location.
@@ -30,6 +32,7 @@ Please read helpFile.htm.
 For bugs, feature requests
 * create a ticket [here](https://github.com/CAST-Extend/com.castsoftware.uc.castdeliverytrigger/issues)
 * for bugs provide:
+
     application Level log (located in Log folder)
 
 For contributions
@@ -63,6 +66,3 @@ Any.
 * Improve logging for first scan operations
 
 # Problems
-
-
-
