@@ -61,6 +61,12 @@ Any.
 * Added online help
 * Added JSON format for trigger
 
+1.1.1
+
+* Corrected JSON output
+* Corrected first scan strategy
+* Implemented numbering of trigger with same timestamp
+
 # Todos
 
 * Improve logging for first scan operations
