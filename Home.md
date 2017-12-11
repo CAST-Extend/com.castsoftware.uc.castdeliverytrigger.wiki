@@ -72,4 +72,9 @@ Any.
 * Improve logging for first scan operations
 
 # Problems
+None as far as now.
+
+# Disclaimer
+The extension is delivered as-is.
+extension is published under GNU LGPL v3 open source license.
 
